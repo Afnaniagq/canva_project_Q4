@@ -1,0 +1,189 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap');
+
+body {
+    font-family: 'Poppins', 'Montserrat', sans-serif;
+    margin: 0 auto; /* Added auto margin for centering on large screens */
+    max-width: 1400px; /* Added max-width for large screens */
+    background: linear-gradient(to bottom, #6A0DAD, #4A90E2, #00C4B4);
+    color: white;
+    text-align: center;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+nav li {
+    margin: 0 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.auth-buttons .button {
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    display: inline-block; /* Make anchor tags behave like block elements for padding */
+    text-decoration: none; /* Remove underline */
+    text-align: center;
+}
+
+.auth-buttons .signup {
+    background-color: #8A2BE2;
+    color: white;
+}
+
+.auth-buttons .login {
+    background-color: white;
+    color: black;
+}
+
+.hero {
+    padding: 100px 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero h1 {
+    font-size: 96px; /* Increased font size */
+    font-weight: 700; /* Explicitly bold */
+    margin: 0;
+    line-height: 1.1; /* Added line-height */
+}
+
+.hero p {
+    font-size: 24px; /* Slightly increased for better readability, still smaller than h1 */
+    margin: 20px 0;
+    line-height: 1.4; /* Added line-height */
+}
+
+.cta-buttons .button {
+    border: none;
+    padding: 15px 30px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    margin: 0 10px;
+    display: inline-block; /* Make anchor tags behave like block elements for padding */
+    text-decoration: none; /* Remove underline */
+    text-align: center;
+}
+
+.cta-buttons .start-designing {
+    background-color: white;
+    color: black;
+}
+
+.cta-buttons .explore-launches {
+    background-color: #2C3E50;
+    color: white;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    nav {
+        margin: 20px 0;
+    }
+
+    .auth-buttons {
+        margin-top: 15px; /* Added margin for spacing */
+    }
+
+    .hero h1 {
+        font-size: 72px; /* Adjusted for tablet */
+        line-height: 1.1;
+    }
+
+    .hero p {
+        font-size: 20px; /* Adjusted for tablet */
+        line-height: 1.4;
+    }
+
+    .cta-buttons {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .cta-buttons .button {
+        margin: 10px 0;
+        width: 80%;
+    }
+}
+
+@media (max-width: 480px) {
+    header {
+        padding: 15px;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    nav ul {
+        flex-direction: column;
+    }
+
+    nav li {
+        margin: 10px 0;
+    }
+
+    .auth-buttons {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        margin-top: 15px; /* Added margin for spacing */
+    }
+
+    .auth-buttons .button {
+        margin: 5px 0;
+        width: 90%; /* Increased width for better tap target */
+    }
+
+    .hero {
+        padding: 60px 0; /* Reduced padding */
+    }
+
+    .hero h1 {
+        font-size: 48px; /* Adjusted for mobile */
+        line-height: 1.1;
+    }
+
+    .hero p {
+        font-size: 18px; /* Adjusted for mobile */
+        line-height: 1.4;
+    }
+
+    .cta-buttons .button {
+        width: 90%; /* Increased width for better tap target */
+    }
+}
